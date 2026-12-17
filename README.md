@@ -19,7 +19,7 @@ Physicist by training (Imperial College London), with 7 years building productio
 
 ## Ongoing
 
-- Clean-room agent evaluation harness with deterministic verifiers and calibrated LLM judge rubrics.
+- Agent evaluation harness with deterministic verifiers and calibrated LLM judge rubrics.
 - Solaris RL agent simulation: framing the ocean as a learned controller for orbital stabilisation and testing whether mimicry acts as exploration or learning.
 - Language Lab Milestone 1: frozen evaluation corpus (`8 dev / 8 heldout_fpr`, matched perturbations, editorial pairs) and local signal sweep.
 - Dormant neurons and plasticity across architectures on physics tasks.
